@@ -64,6 +64,38 @@ Sebelum menjalankan Snake Escape, pastikan perangkat telah memiliki beberapa keb
   ## Cara Instalasi dan Menjalankan Program
   Buka terminal lalu jalankan perintah berikut :
   [GitHub Snake Escape](https://github.com/bahrul-codes/snake-escape)
+
+
+**##Masuk ke direktori projek:**
+-cd snake-escape
+
+**##▶️ Cara Menjalankan Program**
+-Masuk ke folder CODE: cd CODE
+
+**##Kompilasi seluruh file program:**
+-g++ main.cpp menu.cpp game.cpp maze.cpp snake.cpp -o snake_escape -lncurses
+
+**##Jalankan permainan:**
+./snake_escape
+
+**##🎯 Kontrol Permainan**
+Kontrol permainan digunakan untuk mengatur pergerakan ular selama menjelajahi labirin.
+**Tombol	Fungsi :**
+1. Tombol panah	Mengatur arah pergerakan ular
+2. ENTER	Memulai permainan dari menu PLAY
+
+**##🕹️ Cara Bermain**
+1. Jalankan program melalui terminal.
+2. Halaman intro Snake Escape akan ditampilkan.
+3. Tekan sembarang tombol untuk melanjutkan.
+4. Pada halaman menu utama, pilih PLAY dengan menekan ENTER.
+5. Setelah permainan dimulai, kendalikan ular untuk menjelajahi labirin.
+6. Kumpulkan makanan dan hindari rintangan yang ada.
+7. Temukan jalan keluar untuk menyelesaikan tantangan permainan.
+
+⸻
+
+Snake Escape: The Maze Challenge dikembangkan sebagai projek pembelajaran pemrograman C++ secara berkelompok.
   
   
 
